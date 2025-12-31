@@ -44,7 +44,7 @@ public class TestCases extends ExcelDataProvider{ // Lets us read the data
         Assert.assertEquals(currentURL, expectedURL, "URL mismatch");
         WebElement about = driver.findElement(By.xpath("//a[text()='About']"));
         Wrappers.clickOnElement(driver, about);
-        String aboutText = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//p[contains(@class,'lb-font-display-3')][1]"))).getText();
+        String aboutText = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//section[@class='ytabout__content']"))).getText();
         System.out.println("About Page Message:");
         System.out.println(aboutText);
         System.out.println("End Test Case 1");
