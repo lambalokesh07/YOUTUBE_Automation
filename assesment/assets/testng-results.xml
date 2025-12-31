@@ -2,32 +2,32 @@
 <testng-results total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-31T17:22:56Z" name="Test Suite for Buildout" finished-at="2025-12-31T17:23:57Z" duration-ms="60849">
+  <suite started-at="2025-12-31T17:41:40Z" name="Test Suite for Buildout" finished-at="2025-12-31T17:43:50Z" duration-ms="130123">
     <groups>
     </groups>
-    <test started-at="2025-12-31T17:22:56Z" name="Test Cases for Buildout" finished-at="2025-12-31T17:23:57Z" duration-ms="60849">
+    <test started-at="2025-12-31T17:41:40Z" name="Test Cases for Buildout" finished-at="2025-12-31T17:43:50Z" duration-ms="130123">
       <class name="demo.TestCases">
-        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T22:52:56Z" name="startBrowser" finished-at="2025-12-31T22:53:05Z" duration-ms="8171" status="PASS">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T23:11:40Z" name="startBrowser" finished-at="2025-12-31T23:11:45Z" duration-ms="5249" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- startBrowser -->
-        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T22:53:05Z" name="testCase01" finished-at="2025-12-31T22:53:16Z" duration-ms="11651" status="PASS">
+        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T23:11:45Z" name="testCase01" finished-at="2025-12-31T23:12:07Z" duration-ms="22517" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase01 -->
-        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T22:53:16Z" name="testCase02" finished-at="2025-12-31T22:53:26Z" duration-ms="10081" status="PASS">
+        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T23:12:07Z" name="testCase02" finished-at="2025-12-31T23:12:36Z" duration-ms="28464" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase02 -->
-        <test-method signature="testCase03()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T22:53:26Z" name="testCase03" finished-at="2025-12-31T22:53:33Z" duration-ms="6937" status="PASS">
+        <test-method signature="testCase03()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T23:12:36Z" name="testCase03" finished-at="2025-12-31T23:13:05Z" duration-ms="29418" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase03 -->
-        <test-method signature="testCase04()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T22:53:33Z" name="testCase04" finished-at="2025-12-31T22:53:57Z" duration-ms="23348" status="PASS">
+        <test-method signature="testCase04()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T23:13:05Z" name="testCase04" finished-at="2025-12-31T23:13:42Z" duration-ms="37005" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase04 -->
-        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T22:53:57Z" name="endTest" finished-at="2025-12-31T22:53:57Z" duration-ms="635" status="PASS">
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-12-31T23:13:43Z" name="endTest" finished-at="2025-12-31T23:13:50Z" duration-ms="6741" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- endTest -->
